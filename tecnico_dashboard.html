@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Técnico</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #F2F4F7;
+        overflow-x: hidden;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 230px;
+        height: 100vh;
+        background: white;
+        padding-top: 20px;
+        border-right: 2px solid #d3d3d3;
+    }
+
+    .sidebar img.logo {
+        width: 130px;
+        display: block;
+        margin: 0 auto 30px auto;
+    }
+
+    .menu-btn {
+        width: 85%;
+        margin: 10px auto;
+        padding: 14px;
+        border-radius: 8px;
+        border: 1px solid #C5C5C5;
+        background: #0A3A75;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        display: block;
+        text-align: left;
+    }
+
+    .profile-box {
+        position: absolute;
+        bottom: 20px;
+        width: 90%;
+        left: 5%;
+        padding: 15px;
+        background: #fff;
+        border-radius: 10px;
+        border: 1px solid #CCC;
+        text-align: center;
+    }
+
+    .main {
+        margin-left: 260px;
+        padding: 20px;
+    }
+
+    h2 {
+        margin-top: 0;
+        font-size: 24px;
+    }
+
+    .card-container {
+        display: flex;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .card {
+        width: 200px;
+        padding: 20px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 0 5px #d0d0d0;
+        text-align: center;
+    }
+
+    .card h3 {
+        margin: 5px 0;
+        font-size: 30px;
+        color: #0A3A75;
+    }
+
+    .section-box {
+        margin-top: 30px;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 5px #d0d0d0;
+    }
+
+    .bar {
+        height: 12px;
+        background: #eaeaea;
+        border-radius: 8px;
+        margin-top: 8px;
+        position: relative;
+    }
+
+    .bar-fill {
+        height: 100%;
+        background: #0A3A75;
+        border-radius: 8px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 18px;
+    }
+
+    table th, table td {
+        padding: 12px;
+        border-bottom: 1px solid #dcdcdc;
+        text-align: left;
+    }
+
+    .status-confirmada {
+        background: #3CB371;
+        color: white;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+    .status-pendente {
+        background: #FFA500;
+        color: white;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+    .confirm-btn {
+        padding: 10px 15px;
+        background: #0A84FF;
+        border: none;
+        border-radius: 6px;
+        color: white;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <img class="logo" src="img/fortes_engenharia_ltda_logo.jpg">
+
+    <button class="menu-btn">Minhas Horas</button>
+
+    <div class="profile-box">
+        <img src="https://i.pravatar.cc/70" style="border-radius: 50%; margin-bottom: 10px;">
+        <div><strong>Antonio Fagundes</strong></div>
+        <div style="font-size: 13px; color: #555;">Técnico</div>
+        <hr style="margin: 10px 0;">
+        
+        <button onclick="alert('Configurações em desenvolvimento')" style="width: 100%; padding: 8px; cursor: pointer;">⚙ Configurações</button>
+
+        <button onclick="window.location.href='index.html'" style="width: 100%; padding: 8px; margin-top: 5px; cursor: pointer;">⏻ Sair</button>
+
+        <div style="font-size: 11px; margin-top: 10px;">Versão 1.0.0<br>© 2025 Fortes Engenharia</div>
+    </div>
+</div>
+
+<div class="main">
+
+    <h2>Olá, Antonio Fagundes</h2>
+    <p>Visualize e confirme suas horas extras trabalhadas</p>
+
+    <div class="card-container">
+        <div class="card">
+            Total de Horas
+            <h3>4h</h3>
+        </div>
+
+        <div class="card">
+            Confirmadas
+            <h3>2</h3>
+        </div>
+
+        <div class="card">
+            Pendentes
+            <h3>1</h3>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h3>Horas por Obra</h3>
+
+        <p>Obra Vitória Marina</p>
+        <div class="bar"><div class="bar-fill" style="width: 90%;"></div></div>
+
+        <p>Obra Ponte Norte</p>
+        <div class="bar"><div class="bar-fill" style="width: 0%;"></div></div>
+
+        <p>Obra Centro Logístico</p>
+        <div class="bar"><div class="bar-fill" style="width: 0%;"></div></div>
+    </div>
+
+    <div class="section-box">
+        <h3>Registros Detalhados</h3>
+
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Obra</th>
+                <th>Horário</th>
+                <th>Total Horas</th>
+                <th>Status</th>
+                <th>Ação</th>
+            </tr>
+
+            <tr>
+                <td>14/11/2025</td>
+                <td>Obra Vitória Marina</td>
+                <td>17:00 - 19:00</td>
+                <td>2h</td>
+                <td><span class="status-confirmada">Confirmada</span></td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>20/11/2025</td>
+                <td>Obra Vitória Marina</td>
+                <td>18:00 - 19:00</td>
+                <td>1h</td>
+                <td><span class="status-pendente">Pendente</span></td>
+                <td><button class="confirm-btn">Confirmar</button></td>
+            </tr>
+
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

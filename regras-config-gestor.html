@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras e Configurações - Gestor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <img src="img/fortes_engenharia_ltda_logo.jpg" alt="Fortes Logo" />
+            </div>
+
+            <nav class="menu">
+                <ul>
+                    <li>
+                        <a href="dashboard-gestor.html">Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="relatorios-gestor.html">Relatórios</a>
+                    </li>
+                    <li class="active">
+                        <a href="regras-config-gestor.html">Regras e Config.</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="user-box">
+                <b>João Pedro</b><br />
+                Gestor<br /><br />
+
+                <button class="btn" style="width:100%">Configurações</button><br /><br />
+                <button class="btn" style="width:100%">Sair</button>
+
+                <p style="font-size:11px;color:#999;margin-top:15px;">
+                    Versão 1.0.0<br />© 2025 Fortes Engenharia
+                </p>
+            </div>
+        </aside>
+
+    
+        <main class="main">
+            <h1>Regras e Configurações</h1>
+            <p>Ajuste as regras gerais do sistema e os parâmetros de funcionamento.</p>
+
+            <div class="config-section">
+                <h2>Horários Permitidos</h2>
+                <label>Entrada mínima:</label>
+                <input type="time">
+
+                <label>Entrada máxima:</label>
+                <input type="time">
+
+                <label>Saída mínima:</label>
+                <input type="time">
+
+                <label>Saída máxima:</label>
+                <input type="time">
+
+                <button class="btn" style="margin-top:10px;">Salvar</button>
+            </div>
+
+            <div class="config-section">
+                <h2>Configuração de Rotina</h2>
+                <label>Dias permitidos:</label>
+                <select multiple>
+                    <option>Segunda-feira</option>
+                    <option>Terça-feira</option>
+                    <option>Quarta-feira</option>
+                    <option>Quinta-feira</option>
+                    <option>Sexta-feira</option>
+                </select>
+
+                <button class="btn" style="margin-top:10px;">Salvar</button>
+            </div>
+
+            <div class="config-section">
+                <h2>Parâmetros do Sistema</h2>
+                <label>Tempo máximo fora da base (minutos):</label>
+                <input type="number">
+
+                <label>Distância máxima permitida:</label>
+                <input type="number">
+
+                <button class="btn" style="margin-top:10px;">Salvar</button>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>

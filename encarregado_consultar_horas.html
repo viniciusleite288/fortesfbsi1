@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Consultar Horas - Encarregado</title>
+
+<style>
+body { margin: 0; font-family: Arial; background: #f4f4f4; }
+.sidebar { width: 240px; background: white; height: 100vh; position: fixed;
+           border-right: 1px solid #e1e1e1; padding-top: 30px; }
+.logo { text-align: center; margin-bottom: 30px; }
+.logo img { width: 140px; }
+.menu { list-style: none; padding: 0; }
+.menu li { padding: 14px 20px; }
+.menu li:hover { background: #e9f1ff; }
+.menu a { text-decoration: none; color: black; display: block; }
+.menu .active { background: #0C4A9A; color: white; border-radius: 6px; }
+.menu .active a { color: white; }
+
+.container { margin-left: 260px; padding: 40px; }
+
+.card {
+    background: white; padding: 25px; border-radius: 10px;
+    max-width: 350px;
+}
+.card input {
+    width: 100%; padding: 10px; margin-bottom: 15px;
+}
+.btn {
+    background: #0C4A9A; color: white; padding: 12px;
+    border: none; border-radius: 6px; cursor: pointer;
+    width: 100%;
+}
+.btn:hover { background: #093675; }
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">
+        <img src="img/fortes_engenharia_ltda_logo.jpg">
+    </div>
+
+    <ul class="menu">
+        <li><a href="encarregado_dashboard.html">Minhas Solicitações</a></li>
+        <li><a href="encarregado_nova_solicitacao.html">Nova Solicitação</a></li>
+        <li class="active"><a href="encarregado_consultar_horas.html">Consultar Horas</a></li>
+    </ul>
+</div>
+
+<div class="container">
+    <h2>Consultar Horas</h2>
+
+    <div class="card">
+        <label>Data Inicial</label>
+        <input type="date">
+
+        <label>Data Final</label>
+        <input type="date">
+
+        <button class="btn">Buscar</button>
+    </div>
+</div>
+
+</body>
+</html>

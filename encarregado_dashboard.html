@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle de Horas Extras - Encarregado</title>
+
+<style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+
+    .sidebar {
+        width: 240px; background: white; height: 100vh; position: fixed;
+        border-right: 1px solid #e1e1e1; padding-top: 30px;
+    }
+
+    .logo { text-align: center; margin-bottom: 30px; }
+    .logo img { width: 140px; }
+
+    .menu { list-style: none; padding: 0; }
+    .menu li {
+        padding: 14px 20px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+
+    .menu li:hover { background: #e9f1ff; }
+    .menu a { text-decoration: none; color: black; display: block; }
+    .menu .active { background: #0C4A9A; color: white; border-radius: 6px; }
+    .menu .active a { color: white; }
+
+    .container { margin-left: 260px; padding: 40px; }
+
+    .empty-box {
+        margin-top: 60px; background: white; padding: 50px;
+        font-size: 20px; border-radius: 10px;
+        text-align: center; color: #333;
+    }
+
+    .user-box {
+        position: absolute; bottom: 20px; left: 20px;
+        width: 200px; padding: 15px;
+        background: white; border: 1px solid #e1e1e1; border-radius: 8px;
+    }
+
+    .user-box img {
+        width: 45px; border-radius: 50%;
+        float: left; margin-right: 10px;
+    }
+
+    .user-box .name { font-size: 15px; font-weight: bold; }
+    .user-box .role { font-size: 13px; color: gray; }
+
+    .user-box button {
+        margin-top: 12px; width: 100%; padding: 8px;
+        background: #eee; border: none; border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .user-box button:hover { background: #e1e1e1; }
+
+    .version { font-size: 12px; color: gray; margin-top: 10px; text-align: center; }
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">
+        <img src="img/fortes_engenharia_ltda_logo.jpg">
+    </div>
+
+    <ul class="menu">
+        <li class="active"><a href="encarregado_dashboard.html">Minhas Solicitações</a></li>
+        <li><a href="encarregado_nova_solicitacao.html">Nova Solicitação</a></li>
+        <li><a href="encarregado_consultar_horas.html">Consultar Horas</a></li>
+    </ul>
+
+    <div class="user-box">
+        <img src="img/fortes_engenharia_ltda_logo.jpg">
+        <div class="name">Vinicius Leite</div>
+        <div class="role">Encarregado</div>
+
+        <button onclick="alert('Configurações em desenvolvimento')">⚙ Configurações</button>
+        <button onclick="window.location.href='index.html'">⏻ Sair</button>
+
+        <div class="version">
+            Versão 1.0.0<br>© 2025 Fortes Engenharia
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="empty-box">
+        ⚠️ Você não possui nenhuma solicitação ativa no momento
+    </div>
+</div>
+
+</body>
+</html>
